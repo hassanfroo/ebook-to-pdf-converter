@@ -29,15 +29,8 @@ ENV/
 
 # PyInstaller
 *.manifest
-*.spec
 
-# Assets & System
+# System
 .DS_Store
 Thumbs.db
-icon.ico
-icon.png
 *.log
-
-# Project specific
-assets/
-pandoc/
