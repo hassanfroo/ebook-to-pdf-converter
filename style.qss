@@ -1,0 +1,118 @@
+/* Main Window Styles */
+QMainWindow {
+    background-color: #121212;
+}
+
+QWidget {
+    font-family: 'Segoe UI', sans-serif;
+    color: #E0E0E0;
+}
+
+/* Drag and Drop Area */
+#DropZone {
+    border: 2px dashed #3D3D3D;
+    border-radius: 12px;
+    background-color: #1E1E1E;
+}
+
+#DropZone:hover {
+    border-color: #BB86FC;
+    background-color: #252525;
+}
+
+#DropZoneLabel {
+    font-size: 16px;
+    font-weight: bold;
+    color: #BB86FC;
+    margin-bottom: 5px;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #BB86FC;
+    color: #000000;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+#SecondaryBtn {
+    background-color: #3D3D3D;
+    color: #E0E0E0;
+    font-weight: normal;
+}
+
+#SecondaryBtn:hover {
+    background-color: #4D4D4D;
+}
+
+#DangerBtn {
+    background-color: #CF6679;
+    color: #000000;
+}
+
+#DangerBtn:hover {
+    background-color: #DF7689;
+}
+
+QPushButton:hover {
+    background-color: #D7B7FD;
+}
+
+/* Labels */
+#SmallLabel {
+    font-size: 11px;
+    color: #9E9E9E;
+}
+
+/* Combo Box */
+QComboBox {
+    background-color: #1E1E1E;
+    border: 1px solid #333333;
+    border-radius: 4px;
+    padding: 3px 10px;
+    color: #E0E0E0;
+}
+
+QComboBox::drop-down {
+    border: 0px;
+}
+
+/* List Widget */
+QListWidget {
+    background-color: #1E1E1E;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+QListWidget::item {
+    padding: 10px;
+    border-bottom: 1px solid #2A2A2A;
+}
+
+QListWidget::item:selected {
+    background-color: #2D2D2D;
+    color: #BB86FC;
+}
+
+/* Progress Bar */
+QProgressBar {
+    border: 1px solid #333333;
+    border-radius: 5px;
+    text-align: center;
+    background-color: #1E1E1E;
+    height: 10px;
+}
+
+QProgressBar::chunk {
+    background-color: #BB86FC;
+    border-radius: 4px;
+}
+
+/* Status Labels */
+#StatusLabel {
+    color: #03DAC6;
+    font-style: italic;
+}
